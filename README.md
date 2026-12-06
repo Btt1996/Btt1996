@@ -1,193 +1,151 @@
 <div align="center">
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Ahmed%20Taboubi&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Researcher%20%C2%B7%20Data%20Scientist%20%C2%B7%20Builder&descAlignY=57&descSize=17" alt="Ahmed Taboubi" width="100%" />
 
-# Ahmed Taboubi
-### Btt
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=14&duration=3000&pause=1200&color=888888&center=true&vCenter=true&width=580&lines=AI+Engineer+%E2%80%A2+Independent+Researcher;Designing+systems+that+adapt%2C+verify%2C+and+learn;Six+papers.+One+research+arc.+Béja+%E2%86%92+frontier." alt="Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=15&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Independent+AI+researcher+from+B%C3%A9ja%2C+Tunisia;Data+Scientist+with+a+Business+Intelligence+core;Building+MAGO+GPT+%E2%80%94+intelligence+born+in+Carthage;Seven+research+works.+One+arc%3A+adaptive+intelligence." alt="Typing" />
 
 <br/>
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2129--0983-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-2129-0983)
-&nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-btt1996.github.io-111111?style=flat-square&logo=github&logoColor=white)](https://btt1996.github.io)
-&nbsp;
-[![Tunisia](https://img.shields.io/badge/📍_Béja,_Tunisia-111111?style=flat-square)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-btt1996.github.io-111111?style=for-the-badge&logo=githubpages&logoColor=white)](https://btt1996.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmedbtt-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmedbtt)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2129--0983-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-2129-0983)
+[![arXiv](https://img.shields.io/badge/arXiv-2306.09961-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2306.09961)
 
 <br/>
 
 *I don't make models bigger. I rethink what they're built from.*
 
-<br/>
+</div>
+
+---
+
+## About
+
+I'm an **independent AI researcher and data scientist** based in Béja, Tunisia — with a background in **Business Intelligence** and graduate study in **Intelligent Technologies at ENIT** (Tunis El Manar University).
+
+My work sits at the intersection of research and shipping: I publish papers on how intelligent systems learn, verify, and adapt — and I build the systems that test those ideas in the real world.
+
+- 🔬 **Research focus** — latent intent & LLM safety, adaptive multi-agent systems, grounded pre-linguistic intelligence, causal memory
+- 📊 **Professional core** — BI, data analysis, and machine learning, aimed at data science / ML roles internationally and remote
+- 🛠️ **Building now** — [MAGO GPT](https://github.com/Btt1996/mago-gpt), a multilingual AI assistant for Tunisia, and AIOS, an AI-native operating system concept
+- 🌍 **Languages** — Arabic · French · English
+- ✅ **Open to work** — data science, ML engineering, and BI roles
+
+---
+
+## Now — MAGO GPT
+
+> **MAGO GPT** — *Intelligence born in Carthage.*
+> Named after Mago, the Carthaginian writer and scientist.
+
+A multilingual AI assistant built for Tunisia from the ground up — fluent in **Tunisian Derja, Arabic, French, and English**, with its own corpus (**MAGO Corpus**) and evaluation suite (**MAGO Benchmark**: 150 questions, held-out sealed set, hallucination-flagged scoring).
+
+`Next.js` · `FastAPI` · `Gemini` · streaming SSE · curated Tunisian knowledge base with retrieval
+
+→ **[github.com/Btt1996/mago-gpt](https://github.com/Btt1996/mago-gpt)**
+
+**Also in progress — AIOS:** an operating system where the interface itself is a model output. Layout, workflows, and app behaviour expressed and reshaped through natural language, adapting to a behavioural model of the user over time. *No static UI. The OS learns you.*
+
+---
+
+## Research
+
+Seven works, 2023–2026 — one coherent arc: from first principles of learning, to architectures that verify themselves, to intelligence before language. Full texts are in the reader on my [portfolio](https://btt1996.github.io).
+
+| # | Work | Year | Status |
+|---|------|------|--------|
+| 01 | **[The Evolution Theory of Learning](https://arxiv.org/abs/2306.09961)** — Reinforcement learning and biological evolution as the same optimisation principle on different substrates and timescales: natural selection → reward maximisation, speciation → Mixture of Experts. *The origin of the adaptive-intelligence thread.* | 2023 | Published · arXiv:2306.09961 |
+| 02 | **ParallelGuard** — A trustworthiness framework embedded *inside* a Mixture-of-Experts architecture, concurrent with inference rather than post-processing: continuous hallucination detection, dynamic temperature adjustment, confidence monitoring. *Verification shouldn't come after generation.* | 2025 | Preprint · arXiv |
+| 03 | **Router-Based Knowledge Injection** — A lightweight router that compresses external knowledge and patches it directly into model layers — synthesising LoRA, prefix tuning, and knowledge distillation into one injection objective. *Update what the model knows without retraining the model.* | 2025 | Proposed architecture |
+| 04 | **Adaptive Agent Mesh (AAM)** — A preference-aligned multi-agent architecture: Head Orchestrator, specialised workers, persistent memory, and a **Verificator** that learns individual user preferences, scores outputs, and triggers model replacement when quality degrades. *Not optimised for benchmarks. Optimised for you.* | 2026 | Research paper |
+| 05 | **Intention Is All You Need (IAS)** — Intent-Aware Safety: detecting unsafe LLM behaviour from latent intent representations in transformer activations, *before* output is generated — Intent Extraction Network (IEN) + the IntentBench evaluation dataset. *Safety at the source, not the surface.* | 2026 | Preprint |
+| 06 | **LXR: A Large X Model for Grounded, Pre-Linguistic Intelligence** — A position paper arguing intelligence comes before language: multimodal self-supervised latent prediction, synchrony binding, intent as a latent variable via inverse planning — with the LLM used as a scaffold, then withdrawn. Four falsifiable hypotheses. | 2026 | Position paper |
+| 07 | **Closed Loop Cosmology (CLC)** — Black hole singularities as causal seeds for new Big Bang events: a closed cosmological loop formalised through LQC bounce equations, Starobinsky inflation, and Weyl-curvature entropy reset. Six falsifiable predictions. *Every ending is an initialization.* | 2026 | Theoretical preprint |
+
+---
+
+## Selected Projects
+
+| Project | Stack | What it is |
+|---------|-------|------------|
+| **[MAGO GPT](https://github.com/Btt1996/mago-gpt)** | `Next.js` · `FastAPI` · `Python` | Tunisia's multilingual AI assistant — Derja / Arabic / French / English, with MAGO Corpus and MAGO Benchmark |
+| **[Gaze Player](https://github.com/Btt1996/gaze-player)** | `Flutter` · `Dart` · `ML Kit` | Android video player that scans a video moment by moment — who is in frame, and whether they are looking at the camera. Fully on-device, fully offline |
+| **[Btmus](https://github.com/Btt1996/btmuse-3)** | `Flutter` · `iOS` | Offline music player app — my own library, no streaming, no account |
+| **[Telegram Download Bot](https://github.com/Btt1996/telegram-download-bot)** | `Python` · `yt-dlp` · `ffmpeg` | Live bot that turns YouTube links and Spotify playlists into MP3s and posts them to a channel |
+| **[Portfolio](https://github.com/Btt1996/btt1996.github.io)** | `HTML` · `Cloudflare` | Personal site — research reader with all seven papers, 31 certifications, and an interactive AI guide |
+| **[DataProjects](https://github.com/Btt1996/DataProjects)** | `Python` · `Jupyter` | Data analysis and machine-learning project collection |
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+**Languages & ML**
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn&theme=dark" alt="Python, PyTorch, scikit-learn" />
+
+**Engineering**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,flutter,dart,fastapi,sqlite&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Flutter, Dart, FastAPI, SQLite" />
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,cloudflare,linux,vscode&theme=dark" alt="Git, GitHub, GitHub Actions, Cloudflare, Linux, VS Code" />
+
+**AI Providers**
+
+![Claude](https://img.shields.io/badge/Claude-111111?style=flat-square)
+![OpenAI](https://img.shields.io/badge/OpenAI-111111?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-111111?style=flat-square&logo=googlegemini&logoColor=4285F4)
+![Qwen](https://img.shields.io/badge/Qwen-111111?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-111111?style=flat-square&logo=huggingface&logoColor=FFD21E)
 
 </div>
 
 ---
 
-<br/>
+## Credentials
 
-## ⬡ &nbsp; Research
-
-Six works across 2023–2026 — forming a single coherent arc from first principles to deployable architecture.
-
-<br/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**`01`&nbsp;&nbsp; Evolution Theory of Learning**
-&nbsp;&nbsp;`2023` · arXiv
-
-Reinforcement learning and biological evolution are the same optimization principle — running on different substrates and timescales. Formalizes the mapping: natural selection → reward maximization, speciation → Mixture of Experts.
-
-*Origin of the adaptive intelligence thread.*
-
-</td>
-<td width="50%" valign="top">
-
-**`02`&nbsp;&nbsp; ParallelGuard**
-&nbsp;&nbsp;`2025` · Research Paper
-
-A trustworthiness module embedded *inside* a MoE architecture — not post-processing, but concurrent with inference. Continuous hallucination detection, dynamic temperature adjustment, confidence monitoring. Minimal overhead.
-
-*Verification shouldn't come after generation.*
-
-</td>
-</tr>
-<tr><td colspan="2"><br/></td></tr>
-<tr>
-<td width="50%" valign="top">
-
-**`03`&nbsp;&nbsp; Router-Based Knowledge Injection**
-&nbsp;&nbsp;`2025` · Proposed Architecture
-
-A lightweight router that compresses external knowledge and patches it directly into model layers — no full retraining. Synthesizes LoRA, prefix tuning, and knowledge distillation into a unified injection objective.
-
-*Update what the model knows without retraining the model.*
-
-</td>
-<td width="50%" valign="top">
-
-**`04`&nbsp;&nbsp; Adaptive Agent Mesh (AAM)**
-&nbsp;&nbsp;`2026` · Architecture Paper · [ORCID](https://orcid.org/0009-0003-2129-0983)
-
-Hierarchical multi-agent system: Head Orchestrator, specialized workers, persistent memory, and a novel **Verificator** — an agent that learns individual user preferences, scores outputs, and triggers model replacement when quality degrades.
-
-*Not optimized for benchmarks. Optimized for you.*
-
-</td>
-</tr>
-<tr><td colspan="2"><br/></td></tr>
-<tr>
-<td width="50%" valign="top">
-
-**`05`&nbsp;&nbsp; Intention Is All You Need**
-&nbsp;&nbsp;`2026` · Preprint
-
-Intent-Aware Safety (IAS) — detects unsafe LLM behavior via latent intent representations in transformer activations, *before* the output is generated. Components: Intent Extraction Network (IEN) + IntentBench evaluation dataset.
-
-*Safety at the source, not the surface.*
-
-</td>
-<td width="50%" valign="top">
-
-**`06`&nbsp;&nbsp; Closed Loop Cosmology (CLC)**
-&nbsp;&nbsp;`2026` · Preprint
-
-Black hole singularities as causal seeds for new Big Bang events — a closed cosmological loop. Formalized via LQC bounce equations, Starobinsky inflation, and Weyl curvature entropy reset. Six falsifiable predictions.
-
-*Every ending is an initialization.*
-
-</td>
-</tr>
-</table>
-
-<br/>
+- 🎓 **BSc Computer Science — Business Intelligence**, Tunis El Manar University · Graduate study in **Intelligent Technologies**, ENIT
+- 🏅 **31 certifications** across data and AI — Google, IBM (10 badges), Stanford Online machine learning, Google Analytics — full verified list on [LinkedIn](https://www.linkedin.com/in/ahmedbtt) and my [portfolio](https://btt1996.github.io)
+- 🆔 **ORCID:** [0009-0003-2129-0983](https://orcid.org/0009-0003-2129-0983)
 
 ---
 
-<br/>
-
-## ◈ &nbsp; AIOS — What I'm Building Now
-
-> An operating system where the interface itself is a model output.
-
-Layout, automations, workflows, app behavior — expressed and mutated through natural language. The system builds a behavioral model of the user over time and reshapes itself accordingly. No static UI. The OS learns you.
-
-Built with **React** + live **Claude API** for real-time interface morphing.
-
-<br/>
-
----
-
-<br/>
-
-## ▸ &nbsp; Projects
-
-| Project | Stack | What it does |
-|---------|-------|--------------|
-| **ARXIV PULSE** | `Python` · `Claude API` | Research discovery engine — multi-proxy arXiv, AI summaries |
-| **Pathfinding Lab** | `JavaScript` · `Leaflet.js` · `OSM` | 4 algorithms on Béja's real road network |
-| **SmartDigest** | `Android MVVM` · `Gemini` | Notification intelligence — tracks, classifies, summarizes |
-| **German Adaptive Exam** | `React` · `Claude/GPT/Gemini/Qwen` | A1–B1 Goethe-format, multi-provider AI |
-| **Perceptron Studio** | `JavaScript` · `Canvas API` | Live forward pass visualizer — weights, activations, gradients |
-| **Mimic Me** | `Python` · `IP-Adapter` · `ControlNet` · `SDXL` | Style transfer on free GPU infrastructure |
-| **BaccWeb** | `JavaScript` · `PDF.js` | Exam answer overlay tool for Tunisian Baccalaureate |
-
-<br/>
-
----
-
-<br/>
-
-## ⟁ &nbsp; Stack
-
-**ML / Research** &nbsp;
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-![HuggingFace](https://img.shields.io/badge/Transformers-111111?style=flat-square&logo=huggingface&logoColor=FFD21E)
-![Diffusion](https://img.shields.io/badge/SDXL_·_ControlNet_·_IP--Adapter-111111?style=flat-square)
-
-**Engineering** &nbsp;
-![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB)
-![Java](https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android_MVVM-111111?style=flat-square&logo=android&logoColor=3DDC84)
-![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=00C7B7)
-
-**AI Providers** &nbsp;
-![Claude](https://img.shields.io/badge/Claude-111111?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-111111?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-111111?style=flat-square&logo=google&logoColor=4285F4)
-![Qwen](https://img.shields.io/badge/Qwen-111111?style=flat-square)
-
-<br/>
-
----
-
-<br/>
+## GitHub Activity
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Btt1996&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=666666&icon_color=888888&count_private=true)](https://github.com/Btt1996)
+<img src="https://github-readme-stats.vercel.app/api?username=Btt1996&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&count_private=true" alt="GitHub Stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Btt1996&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" height="170" />
 
 <br/>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Btt1996&theme=github-compact&bg_color=0d1117&color=888888&line=444444&point=ffffff&area=true&hide_border=true)](https://github.com/Btt1996)
+<img src="https://streak-stats.demolab.com?user=Btt1996&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 
-<br/><br/>
+<br/>
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2129--0983-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-2129-0983)
-&nbsp;&nbsp;
-[![Portfolio](https://img.shields.io/badge/btt1996.github.io-111111?style=flat-square&logo=github&logoColor=white)](https://btt1996.github.io)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Btt1996&theme=tokyo-night&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+## Connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-btt1996.github.io-111111?style=for-the-badge&logo=githubpages&logoColor=white)](https://btt1996.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmedbtt-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmedbtt)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2129--0983-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-2129-0983)
+
+*Research collaborations, data / ML roles, and interesting systems problems — my LinkedIn is the fastest way to reach me.*
 
 <br/>
 
 *"Every ending is an initialization."*
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" alt="" width="100%" />
 
 </div>
