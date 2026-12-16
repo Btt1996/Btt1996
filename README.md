@@ -32,15 +32,15 @@ My work sits between research and shipping: papers on how intelligent systems le
 
 <img src="assets/heading-builds.svg" alt="Builds" height="40" />
 
-<img src="https://raw.githubusercontent.com/Btt1996/bt-design/0bec2ea775c4ecd9b6424b2790ff17fb71bf8f61/assets/icons/mago.png" alt="MAGO GPT icon" width="132" />
+<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/mago-gpt-ivory-liquid-1024.png" alt="MAGO GPT icon" width="96" />
 
 **[MAGO GPT](https://github.com/Btt1996/mago-gpt)** — Tunisian multilingual assistant in Derja, Arabic, French, and English. It combines Gemini with a local explicit-Derja gate and system. *Intelligence born in Carthage.*
 
-<img src="https://raw.githubusercontent.com/Btt1996/bt-design/0bec2ea775c4ecd9b6424b2790ff17fb71bf8f61/assets/icons/btmus.png" alt="Btmus icon" width="132" />
+<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/btmus-ivory-liquid-1024.png" alt="Btmus icon" width="96" />
 
 **[Btmus](https://github.com/Btt1996/btmuse-3)** — Offline, free Flutter music app for your own library — no streaming, no account. Latest release: 3.2.0 Noir Salon.
 
-<img src="https://raw.githubusercontent.com/Btt1996/bt-design/0bec2ea775c4ecd9b6424b2790ff17fb71bf8f61/assets/icons/bt-dive-app-icon.png" alt="BT Dive icon" width="88" />
+<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/bt-dive-ivory-liquid-1024.png" alt="BT Dive icon" width="96" />
 
 **[BT Dive](https://github.com/Btt1996/bt-dive)** — Windows agent-control app, v0.1 Beta. An agent gets a visible presence and bounded controls, with the door shut by default.
 
