@@ -28,9 +28,32 @@ My work sits between research and shipping: papers on how intelligent systems le
 - **Languages** — Arabic · French · English
 - **In progress** — AIOS, an AI-native operating-system concept where the interface itself adapts to the user
 
+
+---
+
+## Latest — December 2026
+
+- **BT Door is now a family.** [BT Door Dive](https://github.com/Btt1996/bt-dive) is the computer body — a visible, revocable door for AI agents on Windows, with two doors: an external agent connects, or a built-in brain you power with your own model key. One owner at a time, door shut by default, Charbon the black cat as the living presence on screen.
+- **BT Door Glide is new and in build** — the Android smartphone body of BT Door: a fast phone agent that starts acting while you are still speaking. Version 1 stands alone; Glide and Dive commanding each other by voice comes next. Public showcase: [Btt1996/bt-door-glide](https://github.com/Btt1996/bt-door-glide).
+- **BT Chairs reached its 0.3.1 test build** — humans and AI models in one room, brought by your own API keys: join by code or QR, @mentions, votes, whisper threads, moderation and a decision record.
+- **Btmus 4.0 is in build** in the full BT identity; 3.2.0 Noir Salon is the live release, with its site at [btmus.pages.dev](https://btmus.pages.dev).
+- **The BT identity grew up:** [btfontbeja](https://github.com/Btt1996/bt-design) is the BT font, product icons carry fluid palette colour inside the huge BT shape, and the portfolio lives on both [btt1996.github.io](https://btt1996.github.io) and [btt1996.pages.dev](https://btt1996.pages.dev).
+
 ---
 
 <img src="assets/heading-builds.svg" alt="Builds" height="40" />
+
+<img src="assets/bt-door-dive-icon.svg" alt="BT Door Dive icon" width="96" />
+
+**[BT Door Dive](https://github.com/Btt1996/bt-dive)** — The computer body of BT Door. An AI agent gets a visible presence on Windows — Charbon on screen, its own cursor, voice commands, counters showing where the time went — only through a door you open and can shut. Two doors, never both: an external agent connects, or a built-in brain powered by your own model key. In active testing; public showcase with pre-releases, source private.
+
+<img src="assets/bt-logo-white.svg" alt="BT logo" width="110" />
+
+**[BT Door Glide](https://github.com/Btt1996/bt-door-glide)** — The Android smartphone body of BT Door, new and in build. A phone agent designed to start acting while you are still speaking and complete whole tasks, on weak phones too. Version 1 stands alone; voice command between Glide and Dive is the next version. Icon in design — the BT mark stands in for now.
+
+<img src="assets/bt-chairs-icon.svg" alt="BT Chairs icon" width="96" />
+
+**BT Chairs** — One room for humans and AI models: bring your own team by API, join by code or QR, @mention each other, vote, whisper, moderate, and keep a decision record. 0.3.1 test build; not yet public.
 
 <img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/mago-gpt-fluid-85-15-1024.png" alt="MAGO GPT icon" width="96" />
 
@@ -38,19 +61,15 @@ My work sits between research and shipping: papers on how intelligent systems le
 
 <img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/btmus-fluid-85-15-1024.png" alt="Btmus icon" width="96" />
 
-**[Btmus](https://github.com/Btt1996/btmuse-3)** — Offline, free Flutter music app for your own library — no streaming, no account. Latest release: 3.2.0 Noir Salon.
-
-<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/bt-dive-fluid-85-15-1024.png" alt="BT Dive icon" width="96" />
-
-**[BT Dive](https://github.com/Btt1996/bt-dive)** — Windows agent-control app, v0.1 Beta. An agent gets a visible presence and bounded controls, with the door shut by default.
+**[Btmus](https://github.com/Btt1996/btmuse-3)** — Offline, free Flutter music app for your own library — no streaming, no account. Latest release: 3.2.0 Noir Salon; 4.0 in build. Site: [btmus.pages.dev](https://btmus.pages.dev).
 
 <img src="assets/bt-logo-white.svg" alt="BT logo" width="110" />
 
-**[Portfolio](https://btt1996.github.io)** — Personal site and research reader, with papers and certifications. Source: [Btt1996/btt1996.github.io](https://github.com/Btt1996/btt1996.github.io).
+**[Portfolio](https://btt1996.github.io)** — Personal site and research reader, with papers and certifications, in the BT identity on both [btt1996.github.io](https://btt1996.github.io) and [btt1996.pages.dev](https://btt1996.pages.dev). Source: [Btt1996/btt1996.github.io](https://github.com/Btt1996/btt1996.github.io).
 
 <img src="assets/bt-logo-white.svg" alt="BT logo" width="110" />
 
-**[BT Design](https://github.com/Btt1996/bt-design)** — The BT identity: main logo, product icons, palette, and brand book.
+**[BT Design](https://github.com/Btt1996/bt-design)** — The BT identity: main logo, fluid product icons, palette, brand book, and btfontbeja, the BT font.
 
 ---
 
@@ -74,7 +93,7 @@ Seven works, 2023–2026 — one arc: from first principles of learning, to arch
 
 **Languages and ML** — Python · PyTorch · scikit-learn
 
-**Engineering** — React · Next.js · TypeScript · JavaScript · Flutter · Dart · FastAPI · SQLite
+**Engineering** — Python · C# · Kotlin · Flutter · Dart · React · Next.js · TypeScript · FastAPI · SQLite
 
 **Tools** — Git · GitHub Actions · Cloudflare · Linux · VS Code
 
