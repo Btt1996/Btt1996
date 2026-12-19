@@ -59,7 +59,7 @@ My work sits between research and shipping: papers on how intelligent systems le
 
 **[MAGO GPT](https://github.com/Btt1996/mago-gpt)** — Tunisian multilingual assistant in Derja, Arabic, French, and English. It combines Gemini with a local explicit-Derja gate and system. *Intelligence born in Carthage.*
 
-<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/btmus-fluid-85-15-1024.png" alt="Btmus icon" width="96" />
+<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/btmus-deep-sea.svg" alt="Btmus icon" width="96" />
 
 **[Btmus](https://github.com/Btt1996/btmuse-3)** — Offline, free Flutter music app for your own library — no streaming, no account. Latest release: 3.2.0 Noir Salon; 4.0 in build. Site: [btmus.pages.dev](https://btmus.pages.dev).
 
