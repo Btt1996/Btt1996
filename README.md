@@ -47,9 +47,9 @@ My work sits between research and shipping: papers on how intelligent systems le
 
 **[BT Door Dive](https://github.com/Btt1996/bt-dive)** — The computer body of BT Door. An AI agent gets a visible presence on Windows — Charbon on screen, its own cursor, voice commands, counters showing where the time went — only through a door you open and can shut. Two doors, never both: an external agent connects, or a built-in brain powered by your own model key. In active testing; public showcase with pre-releases, source private.
 
-<img src="assets/bt-logo-white.svg" alt="BT logo" width="110" />
+<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/bt-door-glide.svg" alt="BT Door Glide icon" width="96" />
 
-**[BT Door Glide](https://github.com/Btt1996/bt-door-glide)** — The Android smartphone body of BT Door, new and in build. A phone agent designed to start acting while you are still speaking and complete whole tasks, on weak phones too. Version 1 stands alone; voice command between Glide and Dive is the next version. Icon in design — the BT mark stands in for now.
+**[BT Door Glide](https://github.com/Btt1996/bt-door-glide)** — The Android smartphone body of BT Door, new and in build. A phone agent designed to start acting while you are still speaking and complete whole tasks, on weak phones too. Version 1 stands alone; voice command between Glide and Dive is the next version.
 
 <img src="assets/bt-chairs-icon.svg" alt="BT Chairs icon" width="96" />
 
