@@ -34,14 +34,20 @@ My work sits between research and shipping: papers on how intelligent systems le
 ## Latest — December 2026
 
 - **BT Door is now a family.** [BT Door Dive](https://github.com/Btt1996/bt-dive) is the computer body — a visible, revocable door for AI agents on Windows, with two doors: an external agent connects, or a built-in brain you power with your own model key. One owner at a time, door shut by default, Charbon the black cat as the living presence on screen.
-- **BT Door Glide is new and in build** — the Android smartphone body of BT Door: a fast phone agent that starts acting while you are still speaking. Version 1 stands alone; Glide and Dive commanding each other by voice comes next. Public showcase: [Btt1996/bt-door-glide](https://github.com/Btt1996/bt-door-glide).
+- **BT Door Glide reached Phase 0 on Android** — the smartphone body of BT Door: a fast phone agent designed to start acting while you are still speaking, now with its door-keys permission onboarding, its own icon and six changeable icons. Version 1 stands alone; Glide and Dive commanding each other by voice comes next. Public showcase: [Btt1996/bt-door-glide](https://github.com/Btt1996/bt-door-glide).
 - **BT Chairs reached its 0.3.1 test build** — humans and AI models in one room, brought by your own API keys: join by code or QR, @mentions, votes, whisper threads, moderation and a decision record.
 - **Btmus 4.0 is in build** in the full BT identity; 3.2.0 Noir Salon is the live release, with its site at [btmus.pages.dev](https://btmus.pages.dev).
 - **The BT identity grew up:** [btfontbeja](https://github.com/Btt1996/bt-design) is the BT font, product icons carry fluid palette colour inside the huge BT shape, and the portfolio lives on both [btt1996.github.io](https://btt1996.github.io) and [btt1996.pages.dev](https://btt1996.pages.dev).
 
 ---
 
-<img src="assets/heading-builds.svg" alt="Builds" height="40" />
+## BT — group of apps
+
+One identity, one family: **BT** is my group of apps — intelligence, doors, rooms and music under the same mark, the same font, and Charbon the black cat. The BT company site lives at [thebt.pages.dev](https://thebt.pages.dev).
+
+<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/mago-gpt-fluid-85-15-1024.png" alt="MAGO GPT icon" width="96" />
+
+**[MAGO GPT](https://github.com/Btt1996/mago-gpt)** — Tunisian multilingual assistant in Derja, Arabic, French, and English. It combines Gemini with a local explicit-Derja gate and system. *Intelligence born in Carthage.*
 
 <img src="assets/bt-door-dive-icon.svg" alt="BT Door Dive icon" width="96" />
 
@@ -49,19 +55,17 @@ My work sits between research and shipping: papers on how intelligent systems le
 
 <img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/bt-door-glide.svg" alt="BT Door Glide icon" width="96" />
 
-**[BT Door Glide](https://github.com/Btt1996/bt-door-glide)** — The Android smartphone body of BT Door, new and in build. A phone agent designed to start acting while you are still speaking and complete whole tasks, on weak phones too. Version 1 stands alone; voice command between Glide and Dive is the next version.
+**[BT Door Glide](https://github.com/Btt1996/bt-door-glide)** — The Android smartphone body of BT Door, Phase 0 built and in testing on Android. A phone agent designed to start acting while you are still speaking and complete whole tasks, on weak phones too — first launch asks for its door keys (microphone, camera, overlay, accessibility) before anything runs. Version 1 stands alone; voice command between Glide and Dive is the next version.
 
 <img src="assets/bt-chairs-icon.svg" alt="BT Chairs icon" width="96" />
 
 **BT Chairs** — One room for humans and AI models: bring your own team by API, join by code or QR, @mention each other, vote, whisper, moderate, and keep a decision record. 0.3.1 test build; not yet public.
 
-<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/mago-gpt-fluid-85-15-1024.png" alt="MAGO GPT icon" width="96" />
-
-**[MAGO GPT](https://github.com/Btt1996/mago-gpt)** — Tunisian multilingual assistant in Derja, Arabic, French, and English. It combines Gemini with a local explicit-Derja gate and system. *Intelligence born in Carthage.*
-
 <img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/btmus-deep-sea.svg" alt="Btmus icon" width="96" />
 
 **[Btmus](https://github.com/Btt1996/btmuse-3)** — Offline, free Flutter music app for your own library — no streaming, no account. Latest release: 3.2.0 Noir Salon; 4.0 in build. Site: [btmus.pages.dev](https://btmus.pages.dev).
+
+### Also
 
 <img src="assets/bt-logo-white.svg" alt="BT logo" width="110" />
 
