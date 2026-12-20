@@ -46,7 +46,7 @@ My work sits between research and shipping: papers on how intelligent systems le
 
 One identity, one family: **BT** is my group of apps — intelligence, doors, rooms and music under the same mark, the same font, and Charbon the black cat. The BT company site lives at [thebt.pages.dev](https://thebt.pages.dev).
 
-<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/mago-gpt-fluid-85-15-1024.png" alt="BT MAGO icon" width="96" />
+<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/bt-mago-v2-crimson-1024.png" alt="BT MAGO icon" width="96" />
 
 **[BT MAGO](https://github.com/Btt1996/bt-mago)** (formerly MAGO GPT) — Derja-first language intelligence (Derja, Arabic, French, English). It combines Gemini with a local explicit-Derja gate and system — not a separately trained model. *Intelligence born in Carthage.* Site: [bt-mago.pages.dev](https://bt-mago.pages.dev/).
 
