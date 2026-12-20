@@ -33,6 +33,7 @@ My work sits between research and shipping: papers on how intelligent systems le
 
 ## Latest — December 2026
 
+- **MAGO GPT is now BT MAGO** — Morphology-Aware, Attestation-Gated Generative Orchestrator: Derja-first language intelligence (Derja, Arabic, French, English), combining Gemini with a local explicit-Derja gate and system, not a separately trained model. Native-speaker review is complete (419/419 judged). Repo: [Btt1996/bt-mago](https://github.com/Btt1996/bt-mago) · Site: [bt-mago.pages.dev](https://bt-mago.pages.dev/). *Intelligence born in Carthage.*
 - **BT Door is now a family.** [BT Door Dive](https://github.com/Btt1996/bt-dive) is the computer body — a visible, revocable door for AI agents on Windows, with two doors: an external agent connects, or a built-in brain you power with your own model key. One owner at a time, door shut by default, Charbon the black cat as the living presence on screen.
 - **BT Door Glide reached Phase 0 on Android** — the smartphone body of BT Door: a fast phone agent designed to start acting while you are still speaking, now with its door-keys permission onboarding, its own icon and six changeable icons. Version 1 stands alone; Glide and Dive commanding each other by voice comes next. Public showcase: [Btt1996/bt-door-glide](https://github.com/Btt1996/bt-door-glide).
 - **BT Chairs reached its 0.3.1 test build** — humans and AI models in one room, brought by your own API keys: join by code or QR, @mentions, votes, whisper threads, moderation and a decision record.
@@ -45,9 +46,9 @@ My work sits between research and shipping: papers on how intelligent systems le
 
 One identity, one family: **BT** is my group of apps — intelligence, doors, rooms and music under the same mark, the same font, and Charbon the black cat. The BT company site lives at [thebt.pages.dev](https://thebt.pages.dev).
 
-<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/mago-gpt-fluid-85-15-1024.png" alt="MAGO GPT icon" width="96" />
+<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/mago-gpt-fluid-85-15-1024.png" alt="BT MAGO icon" width="96" />
 
-**[MAGO GPT](https://github.com/Btt1996/mago-gpt)** — Tunisian multilingual assistant in Derja, Arabic, French, and English. It combines Gemini with a local explicit-Derja gate and system. *Intelligence born in Carthage.*
+**[BT MAGO](https://github.com/Btt1996/bt-mago)** (formerly MAGO GPT) — Derja-first language intelligence (Derja, Arabic, French, English). It combines Gemini with a local explicit-Derja gate and system — not a separately trained model. *Intelligence born in Carthage.* Site: [bt-mago.pages.dev](https://bt-mago.pages.dev/).
 
 <img src="assets/bt-door-dive-icon.svg" alt="BT Door Dive icon" width="96" />
 
