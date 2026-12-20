@@ -33,9 +33,9 @@ My work sits between research and shipping: papers on how intelligent systems le
 
 ## Latest — December 2026
 
-- **MAGO GPT is now BT MAGO** — Morphology-Aware, Attestation-Gated Generative Orchestrator: Derja-first language intelligence (Derja, Arabic, French, English), combining Gemini with a local explicit-Derja gate and system, not a separately trained model. Native-speaker review is complete (419/419 judged). Repo: [Btt1996/bt-mago](https://github.com/Btt1996/bt-mago) · Site: [bt-mago.pages.dev](https://bt-mago.pages.dev/). *Intelligence born in Carthage.*
 - **BT Door is now a family.** [BT Door Dive](https://github.com/Btt1996/bt-dive) is the computer body — a visible, revocable door for AI agents on Windows, with two doors: an external agent connects, or a built-in brain you power with your own model key. One owner at a time, door shut by default, Charbon the black cat as the living presence on screen.
 - **BT Door Glide reached Phase 0 on Android** — the smartphone body of BT Door: a fast phone agent designed to start acting while you are still speaking, now with its door-keys permission onboarding, its own icon and six changeable icons. Version 1 stands alone; Glide and Dive commanding each other by voice comes next. Public showcase: [Btt1996/bt-door-glide](https://github.com/Btt1996/bt-door-glide).
+- **MAGO GPT is now BT MAGO** — Morphology-Aware, Attestation-Gated Generative Orchestrator: Derja-first language intelligence (Derja, Arabic, French, English), combining Gemini with a local explicit-Derja gate and system, not a separately trained model. Native-speaker review is complete (419/419 judged). Repo: [Btt1996/bt-mago](https://github.com/Btt1996/bt-mago) · Site: [bt-mago.pages.dev](https://bt-mago.pages.dev/). *Intelligence born in Carthage.*
 - **BT Chairs reached its 0.3.1 test build** — humans and AI models in one room, brought by your own API keys: join by code or QR, @mentions, votes, whisper threads, moderation and a decision record.
 - **Btmus 4.0 is in build** in the full BT identity; 3.2.0 Noir Salon is the live release, with its site at [btmus.pages.dev](https://btmus.pages.dev).
 - **The BT identity grew up:** [btfontbeja](https://github.com/Btt1996/bt-design) is the BT font, product icons carry fluid palette colour inside the huge BT shape, and the portfolio lives on both [btt1996.github.io](https://btt1996.github.io) and [btt1996.pages.dev](https://btt1996.pages.dev).
@@ -46,10 +46,6 @@ My work sits between research and shipping: papers on how intelligent systems le
 
 One identity, one family: **BT** is my group of apps — intelligence, doors, rooms and music under the same mark, the same font, and Charbon the black cat. The BT company site lives at [thebt.pages.dev](https://thebt.pages.dev).
 
-<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/bt-mago-v2-crimson-1024.png" alt="BT MAGO icon" width="96" />
-
-**[BT MAGO](https://github.com/Btt1996/bt-mago)** (formerly MAGO GPT) — Derja-first language intelligence (Derja, Arabic, French, English). It combines Gemini with a local explicit-Derja gate and system — not a separately trained model. *Intelligence born in Carthage.* Site: [bt-mago.pages.dev](https://bt-mago.pages.dev/).
-
 <img src="assets/bt-door-dive-icon.svg" alt="BT Door Dive icon" width="96" />
 
 **[BT Door Dive](https://github.com/Btt1996/bt-dive)** — The computer body of BT Door. An AI agent gets a visible presence on Windows — Charbon on screen, its own cursor, voice commands, counters showing where the time went — only through a door you open and can shut. Two doors, never both: an external agent connects, or a built-in brain powered by your own model key. In active testing; public showcase with pre-releases, source private.
@@ -58,7 +54,11 @@ One identity, one family: **BT** is my group of apps — intelligence, doors, ro
 
 **[BT Door Glide](https://github.com/Btt1996/bt-door-glide)** — The Android smartphone body of BT Door, Phase 0 built and in testing on Android. A phone agent designed to start acting while you are still speaking and complete whole tasks, on weak phones too — first launch asks for its door keys (microphone, camera, overlay, accessibility) before anything runs. Version 1 stands alone; voice command between Glide and Dive is the next version.
 
-<img src="assets/bt-chairs-icon.svg" alt="BT Chairs icon" width="96" />
+<img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/bt-mago-v2-crimson-1024.png" alt="BT MAGO icon" width="96" />
+
+**[BT MAGO](https://github.com/Btt1996/bt-mago)** (formerly MAGO GPT) — Derja-first language intelligence (Derja, Arabic, French, English). It combines Gemini with a local explicit-Derja gate and system — not a separately trained model. *Intelligence born in Carthage.* Site: [bt-mago.pages.dev](https://bt-mago.pages.dev/).
+
+<img src="assets/bt-chairs-icon-v2-blue.png" alt="BT Chairs icon" width="96" />
 
 **BT Chairs** — One room for humans and AI models: bring your own team by API, join by code or QR, @mention each other, vote, whisper, moderate, and keep a decision record. 0.3.1 test build; not yet public.
 
